@@ -3,7 +3,7 @@
 Status: first design prototype committed to GitHub main; Pages deployment not yet verified. Existing author website remains unchanged.
 
 ## Preview
-Open `index.html` in a browser. No dependencies or build step. Responsive, keyboard-friendly, offline-capable. The cover illustrations are deliberately temporary CSS mockups, not the published artwork. All blurbs are provisional; publication status and retailer links have deliberately been omitted until verified. Replace all mock covers with approved front-cover assets before public deployment, including the hero. Confirm approved biography and copy, existing URLs and any legacy redirects. No purchase or contact functionality has been fabricated.
+Open `index.html` in a browser. No dependencies or build step. Responsive, keyboard-friendly, offline-capable. The four current cover images are extracted from the existing book artwork. All blurbs are provisional; publication status and retailer links have deliberately been omitted until verified. Cover artwork has been added to the hero and catalogue; Steve remains text-only until artwork is available. Confirm approved biography and copy, existing URLs and any legacy redirects. No purchase or contact functionality has been fabricated.
 
 ## Brand
 Matches FW Hub's actual palette: midnight #101923, panel #172431, line #324253, Falcon blue #1557a6, ice #80baff, near-white #f3f5f8. Author-only accent #d3b67d. Georgia serif headings and system UI body. FW Hub parent brand is unchanged.
@@ -17,3 +17,7 @@ Matches FW Hub's actual palette: midnight #101923, panel #172431, line #324253, 
 6. Update the Fordwalls.co.nz LIVE README & Handover in Drive with actual deployment state, commit and rollback records.
 
 No CNAME is supplied in this prototype to avoid prematurely claiming the active domain.
+
+## Cover artwork and release schedule — 9 December 2026 NZDT
+
+Front-only cover crops from the Drive KDP print wraps for the Empty Chair trilogy and latest joke-book ebook cover are now web-optimised WebP assets in `assets/`. Steve has no cover yet. Released dates reflect the earliest KDP live notifications found, in NZ local time: Bad Jokes 15 September 2026; The World Before 8 November 2026. Planned: At War early 2027, After mid 2027, Steve late 2027. No DNS or Firebase changes made. Private recovery asset bundle stored in the Fordwalls website recovery folder.
