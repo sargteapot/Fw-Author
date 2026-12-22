@@ -1,3 +1,11 @@
+# Public website: allow OpenAI search and user-requested visits.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
 User-agent: *
 Allow: /
+
 Sitemap: https://jesse.fordwalls.co.nz/sitemap.xml
